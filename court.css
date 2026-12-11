@@ -1,0 +1,21 @@
+/* 코트와 골대만의 스타일. 공간 축 색상과 독립적으로 조절합니다. */
+.court {
+  --court-color:  #d3d2d2;
+  --court-width: 1.2px;
+  --basket-color: #d3d2d2;
+  --basket-width: 1.6px;
+  pointer-events: none;
+}
+.court-line {
+  fill: none;
+  stroke: var(--court-color);
+  stroke-width: var(--court-width);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  vector-effect: non-scaling-stroke;
+}
+.court-dashed { stroke-dasharray: 7 6; }
+.basket-line {
+  stroke: var(--basket-color);
+  stroke-width: var(--basket-width);
+}

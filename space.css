@@ -1,0 +1,53 @@
+/* 공간 스타일: 색, 선 굵기, 글자 크기를 여기서 수정하세요. */
+:root {
+  --space-axis-color: #b0b0b0;
+  --space-grid-color: #e5e5e5;
+  --space-label-color: #b0b0b0;
+  --space-axis-width: 1.3px;
+  --space-grid-width: 0.7px;
+  --space-font-size: 11px;
+}
+.space-background, .space-guide { pointer-events: none; }
+.space-line, .space-tick {
+  stroke: var(--space-axis-color);
+  stroke-width: var(--space-axis-width);
+  vector-effect: non-scaling-stroke;
+}
+.space-grid {
+  stroke: var(--space-grid-color);
+  stroke-width: var(--space-grid-width);
+  vector-effect: non-scaling-stroke;
+}
+.space-label {
+  fill: var(--space-label-color);
+  font: var(--space-font-size) sans-serif;
+  paint-order: stroke;
+  stroke: #fff;
+  stroke-width: 3px;
+  stroke-linejoin: round;
+}
+/* 왼쪽 아래 가이드 전용 색상: :root의 공간 축 색상과 독립적입니다. */
+.space-guide {
+  --space-axis-color: #000;
+  --space-label-color: #000;
+  --guide-panel-color: #fff;
+  --guide-panel-opacity: 0.92;
+}
+
+.space-guide-panel {
+  fill: var(--guide-panel-color);
+  fill-opacity: var(--guide-panel-opacity);
+}
+
+/* 축 단위 설명 */
+.space-description {
+  margin: 0;
+  font: 12px sans-serif;
+  color: #666;
+}
+
+/* 화면 가장자리 축 눈금: 중앙의 코트와 겹치지 않게 표시 */
+.space-rulers { display: none; pointer-events: none; }
+.space-rulers .space-label { stroke-width: 4px; }
+
+.space-axis-name { font-weight: 600; }

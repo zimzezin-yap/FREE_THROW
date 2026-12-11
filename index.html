@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="ko">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Free Throw Image Test</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="space.css">
+    <link rel="stylesheet" href="court.css">
+    <script src="trials.js" defer></script>
+    <script src="alignment-settings.js" defer></script>
+    <script src="alignment.js" defer></script>
+    <script src="space-settings.js" defer></script>
+    <script src="space.js" defer></script>
+    <script src="ground-settings.js" defer></script>
+    <script src="ground.js" defer></script>
+    <script src="participants.js" defer></script>
+    <script src="court-settings.js" defer></script>
+    <script src="court.js" defer></script>
+    <script src="surfaces.js" defer></script>
+    <script src="hull3d.js" defer></script>
+    <script src="ribbons.js" defer></script>
+    <script src="script.js" defer></script>
+  </head>
+  <body>
+    <h1 class="page-title">Free Throw Image Test</h1>
+    <svg id="pose" role="img" aria-label="3D 선수 윤곽과 공. 드래그로 회전, 오른쪽 버튼 또는 Shift 드래그로 이동, 스크롤로 확대 및 축소"></svg>
+    <div class="bottom-controls">
+    <div class="playback-controls" role="group" aria-label="재생 컨트롤">
+    <input id="frame-slider" type="range" min="0" max="239" step="1" value="0" aria-label="상승 시작 기준 상대 프레임 선택" aria-orientation="horizontal">
+    <button id="play-button" type="button" aria-label="재생" title="재생" aria-controls="frame-slider" aria-pressed="false">▶</button>
+    <button id="replay-button" type="button" aria-label="처음부터 다시 재생" title="처음부터 다시 재생" aria-controls="frame-slider">↻</button>
+    </div>
+    <div class="view-controls" role="group" aria-label="시각화 모드">
+      <button type="button" class="view-button" data-view="original" aria-pressed="true" aria-controls="pose">original</button>
+      <button type="button" class="view-button" data-view="test1" aria-pressed="false" aria-controls="pose">Faces</button>
+      <button type="button" class="view-button" data-view="test2" aria-pressed="false" aria-controls="pose">Union</button>
+      <button type="button" class="view-button" data-view="test3" aria-pressed="false" aria-controls="pose">Trails</button>
+      <button type="button" class="view-button" data-view="test4" aria-pressed="false" aria-controls="pose">Ribbon</button>
+      <button type="button" class="view-button" data-view="test5" aria-pressed="false" aria-controls="pose">Hull</button>
+      <button type="button" class="view-button" data-view="test6" aria-pressed="false" aria-controls="pose">Slices</button>
+    </div>
+    </div>
+  </body>
+</html>

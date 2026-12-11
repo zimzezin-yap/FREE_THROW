@@ -1,0 +1,56 @@
+[
+  {
+    "participant": "P0001",
+    "count": 86,
+    "min": -73,
+    "max": 142,
+    "frames": 216,
+    "initial": -73,
+    "allValid": true
+  },
+  {
+    "participant": "P0002",
+    "count": 93,
+    "min": -107,
+    "max": 94,
+    "frames": 202,
+    "initial": -107,
+    "allValid": true
+  },
+  {
+    "participant": "P0003",
+    "count": 90,
+    "min": -67,
+    "max": 137,
+    "frames": 205,
+    "initial": -67,
+    "allValid": true
+  },
+  {
+    "participant": "P0004",
+    "count": 89,
+    "min": -84,
+    "max": 127,
+    "frames": 212,
+    "initial": -84,
+    "allValid": true
+  },
+  {
+    "participant": "P0005",
+    "count": 98,
+    "min": -109,
+    "max": 100,
+    "frames": 210,
+    "initial": -109,
+    "allValid": true
+  },
+  {
+    "participant": "all",
+    "count": 456,
+    "min": -67,
+    "max": 94,
+    "frames": 162,
+    "initial": -67,
+    "allValid": true
+  }
+]
