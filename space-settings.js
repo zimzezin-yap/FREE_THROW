@@ -15,7 +15,7 @@ const spaceSettings = {
   origin: null,
   tickSpacingPx: 90, // 확대해도 눈금 사이의 화면 간격을 유지
   maxTicks: 70, // 축 하나당 최대 눈금 수
-  gridVisible: true,
+  gridVisible: false,
   axisScreenMargin: 28, // 화면 가장자리 여백(px)
   axisSwapThreshold: 0.08, // 가로 방향 우세 축 전환 여유값(깜빡임 방지)
   zoomSensitivity: 0.001, // 휠 확대 속도
